@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web3 Academy | Domina el Futuro Web3</title>
+    <!-- Incluye el CDN de Tailwind CSS para aplicar los estilos -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Sección de Navegación (Header) -->
+    <header class="sticky top-0 z-50 bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row items-center justify-between">
+            <div class="flex items-center gap-2 mb-4 md:mb-0">
+                <svg xmlns="http://www.w3.org/2000/svg" class="text-blue-600 h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <a href="#" class="text-2xl font-bold text-blue-900">Web3 Academy</a>
+            </div>
+            <nav class="w-full md:w-auto">
+                <ul class="flex flex-col md:flex-row items-center text-center md:text-left gap-6 list-none font-medium text-gray-600">
+                    <li><a href="#" class="hover:text-blue-600 transition duration-300">Inicio</a></li>
+                    <li><a href="#contratos" class="hover:text-blue-600 transition duration-300">Contratos inteligentes</a></li>
+                    <li><a href="#nfts" class="hover:text-blue-600 transition duration-300">Creación de NFTs</a></li>
+                    <li><a href="#trading" class="hover:text-blue-600 transition duration-300">Trading & Pools</a></li>
+                    <li><a href="#newsletter" class="hover:text-blue-600 transition duration-300">Newsletter</a></li>
+                    <li class="mt-4 md:mt-0 md:ml-8">
+                        <a href="#" class="bg-blue-600 text-white px-6 py-3 rounded-full shadow-lg hover:bg-blue-700 transition duration-300">Biblioteca de NFTs</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección 1: Héroe y Características Principales -->
+        <section class="py-16 md:py-24">
+            <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-center gap-12">
+                <div class="text-center md:text-left md:w-1/2">
+                    <h1 class="text-4xl md:text-5xl font-bold leading-tight text-blue-900 mb-6">Domina el futuro de las finanzas digitales en Bolivia</h1>
+                    <p class="text-lg text-gray-600 mb-8">Aprende Web3, blockchain y DeFi con la plataforma educativa más completa. Desde contratos inteligentes hasta NFTs, te guiamos paso a paso.</p>
+                    <div class="flex flex-col md:flex-row items-center gap-4">
+                        <a href="#" class="bg-blue-600 text-white px-8 py-4 rounded-full shadow-lg hover:bg-blue-700 transition duration-300 w-full md:w-auto text-center">Comenzar Ahora</a>
+                        <a href="#" class="bg-transparent text-blue-600 border border-blue-600 px-8 py-4 rounded-full hover:bg-blue-50 transition duration-300 w-full md:w-auto text-center">Ver Demo</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://placehold.co/600x400/E5E7EB/4B5563?text=3D+Web3+Blocks" alt="Ilustración 3D de bloques de construcción" class="rounded-xl shadow-2xl w-full">
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4">Todo lo que necesitas para dominar Web3</h2>
+                <p class="text-lg text-gray-600 mb-12">Herramientas y conocimientos esenciales para convertirte en un experto en blockchain</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Tarjeta de Creación de NFTs -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 text-center hover:scale-105 transition duration-300">
+                        <img src="https://placehold.co/64x64/E0E7FF/3B82F6?text=NFT" alt="Ícono de NFTs" class="mx-auto mb-6">
+                        <h3 class="text-xl font-semibold mb-2">Creación de NFTs</h3>
+                        <p class="text-gray-500">Aprende a crear, mintear y gestionar tus propios NFTs paso a paso</p>
+                    </div>
+                    <!-- Tarjeta de Swaps & Trading -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 text-center hover:scale-105 transition duration-300">
+                        <img src="https://placehold.co/64x64/E0E7FF/3B82F6?text=SWAP" alt="Ícono de Swaps & Trading" class="mx-auto mb-6">
+                        <h3 class="text-xl font-semibold mb-2">Swaps & Trading</h3>
+                        <p class="text-gray-500">Domina el intercambio de tokens y las estrategias de trading</p>
+                    </div>
+                    <!-- Tarjeta de Liquidity Pools -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 text-center hover:scale-105 transition duration-300">
+                        <img src="https://placehold.co/64x64/E0E7FF/3B82F6?text=LIQ" alt="Ícono de Liquidity Pools" class="mx-auto mb-6">
+                        <h3 class="text-xl font-semibold mb-2">Liquidity Pools</h3>
+                        <p class="text-gray-500">Comprende cómo funcionan los pools de liquidez y farming</p>
+                    </div>
+                    <!-- Tarjeta de Faucet de Tokens -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 text-center hover:scale-105 transition duration-300">
+                        <img src="https://placehold.co/64x64/E0E7FF/3B82F6?text=FAUCET" alt="Ícono de Faucet de Tokens" class="mx-auto mb-6">
+                        <h3 class="text-xl font-semibold mb-2">Faucet de Tokens</h3>
+                        <p class="text-gray-500">Obtén tokens de prueba para practicar sin riesgos</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 2: Contratos Inteligentes y NFTs -->
+        <section id="contratos" class="py-16 md:py-24 bg-gray-100">
+            <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="https://placehold.co/600x400/1F2937/F9FAFB?text=Código+de+Contratos" alt="Captura de pantalla de código de contratos inteligentes" class="rounded-xl shadow-2xl w-full">
+                </div>
+                <div class="md:w-1/2 text-center md:text-left">
+                    <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4">Aprende a crear contratos inteligentes</h2>
+                    <p class="text-lg text-gray-600 mb-8">Domina Solidity y desarrolla contratos seguros y eficientes. Desde conceptos básicos hasta patrones avanzados de desarrollo.</p>
+                    <ul class="list-none text-left mb-8 space-y-2">
+                        <li class="flex items-center gap-2 text-gray-600"><span class="text-green-500 font-bold text-lg">✓</span> Fundamentos de Solidity y EVM</li>
+                        <li class="flex items-center gap-2 text-gray-600"><span class="text-green-500 font-bold text-lg">✓</span> Patrones de seguridad y mejores prácticas</li>
+                        <li class="flex items-center gap-2 text-gray-600"><span class="text-green-500 font-bold text-lg">✓</span> Testing y deployment automatizado</li>
+                        <li class="flex items-center gap-2 text-gray-600"><span class="text-green-500 font-bold text-lg">✓</span> Integración con frontend (Web3.js/Ethers.js)</li>
+                    </ul>
+                    <a href="#" class="bg-blue-600 text-white px-8 py-4 rounded-full shadow-lg hover:bg-blue-700 transition duration-300">Empezar Curso</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="nfts" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4">Crea y comercializa NFTs únicos</h2>
+                <p class="text-lg text-gray-600 mb-12">Desde la creación artística hasta el marketplace, aprende todo el ecosistema NFT</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Tarjeta NFT 1 -->
+                    <div class="bg-white p-6 rounded-2xl shadow-lg border border-gray-200 text-center hover:scale-105 transition duration-300">
+                        <img src="https://placehold.co/400x400/D0F0FF/3B82F6?text=Gato+NFT+1" alt="Winnie Chain NFT 1" class="rounded-lg mb-4 w-full">
+                        <h3 class="text-xl font-semibold mb-1">Winnie Chain NFT 1</h3>
+                        <p class="text-lg font-bold text-blue-600 mb-4">2.5 ETH</p>
+                        <button class="bg-transparent text-blue-600 border border-blue-600 px-6 py-3 rounded-full hover:bg-blue-50 transition duration-300 w-full">Comprar</button>
+                    </div>
+                    <!-- Tarjeta NFT 2 -->
+                    <div class="bg-white p-6 rounded-2xl shadow-lg border border-gray-200 text-center hover:scale-105 transition duration-300">
+                        <img src="https://placehold.co/400x400/FFDDC1/FF8C00?text=Gato+NFT+2" alt="Winnie Chain NFT 2" class="rounded-lg mb-4 w-full">
+                        <h3 class="text-xl font-semibold mb-1">Winnie Chain NFT 2</h3>
+                        <p class="text-lg font-bold text-blue-600 mb-4">1.8 ETH</p>
+                        <button class="bg-transparent text-blue-600 border border-blue-600 px-6 py-3 rounded-full hover:bg-blue-50 transition duration-300 w-full">Comprar</button>
+                    </div>
+                    <!-- Tarjeta NFT 3 -->
+                    <div class="bg-white p-6 rounded-2xl shadow-lg border border-gray-200 text-center hover:scale-105 transition duration-300">
+                        <img src="https://placehold.co/400x400/E8F0F8/4B5563?text=Gato+NFT+3" alt="Winnie Chain NFT 3" class="rounded-lg mb-4 w-full">
+                        <h3 class="text-xl font-semibold mb-1">Winnie Chain NFT 3</h3>
+                        <p class="text-lg font-bold text-blue-600 mb-4">0.9 ETH</p>
+                        <button class="bg-transparent text-blue-600 border border-blue-600 px-6 py-3 rounded-full hover:bg-blue-50 transition duration-300 w-full">Comprar</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 3: Trading y Newsletter -->
+        <section id="trading" class="py-16 md:py-24 bg-gray-100">
+            <div class="container mx-auto px-4 flex flex-col md:flex-row-reverse items-center justify-center gap-12">
+                <div class="md:w-1/2 text-center md:text-left">
+                    <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4">Domina el trading DeFi</h2>
+                    <p class="text-lg text-gray-600 mb-8">Aprende swaps, liquidity pools, yield farming y estrategias avanzadas de DeFi</p>
+                    <div class="flex flex-col md:flex-row gap-4 mb-8">
+                        <div class="bg-white p-6 rounded-2xl shadow-md border border-gray-200 text-left flex-1">
+                            <img src="https://placehold.co/48x48/F3F4F6/6B7280?text=SWAP" alt="Ícono de swaps" class="mb-4">
+                            <h3 class="text-xl font-semibold mb-1">Swaps Instantáneos</h3>
+                            <p class="text-gray-500 text-sm">Intercambia tokens al mejor precio del mercado</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-2xl shadow-md border border-gray-200 text-left flex-1">
+                            <img src="https://placehold.co/48x48/F3F4F6/6B7280?text=POOL" alt="Ícono de pools" class="mb-4">
+                            <h3 class="text-xl font-semibold mb-1">Liquidity Pools</h3>
+                            <p class="text-gray-500 text-sm">Proporciona liquidez y gana comisiones</p>
+                        </div>
+                    </div>
+                    <a href="#" class="bg-blue-600 text-white px-8 py-4 rounded-full shadow-lg hover:bg-blue-700 transition duration-300">Acceder a Trading</a>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://placehold.co/600x400/1F2937/F9FAFB?text=Gráfico+de+Trading" alt="Captura de pantalla de un panel de trading" class="rounded-xl shadow-2xl w-full">
+                </div>
+            </div>
+        </section>
+
+        <section id="newsletter" class="py-16 md:py-24">
+            <div class="container mx-auto px-4 text-center">
+                <div class="bg-orange-500 text-white p-8 md:p-16 rounded-2xl shadow-2xl">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Mantente al día con Web3</h2>
+                    <p class="text-lg mb-8">Recibe las últimas noticias, tutoriales y oportunidades directamente en tu inbox</p>
+                    <div class="flex flex-col md:flex-row items-center justify-center gap-4">
+                        <input type="email" placeholder="tu@email.com" class="p-4 rounded-full w-full max-w-lg text-gray-900 border-none outline-none">
+                        <button class="bg-blue-600 text-white px-8 py-4 rounded-full shadow-lg hover:bg-blue-700 transition duration-300 w-full md:w-auto">Suscribirse</button>
+                    </div>
+                    <p class="text-sm mt-4 opacity-80">No spam. Cancela cuando quieras.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sección de Pie de Página (Footer) -->
+    <footer class="bg-gray-900 text-white py-16 md:py-24">
+        <div class="container mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="col-span-1">
+                <h3 class="text-xl font-bold mb-4">Web3 Academy</h3>
+                <p class="text-gray-400 text-sm mb-4">La plataforma educativa líder para aprender Web3, Blockchain y DeFi</p>
+                <div class="flex gap-4 mt-4">
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 11.4-12.2 10c-1-.7-4-1.8-6-3-2.2-2.5-.7-8.5 2-11 5-4 12-4.5 12-4.5z"/><path d="M12 15c4.7 0 8.5-3.8 8.5-8.5S16.7 0 12 0 3.5 3.8 3.5 8.5 7.3 15 12 15z"/></svg>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8c2.2 0 4 1.8 4 4s-1.8 4-4 4-4-1.8-4-4 1.8-4 4-4zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/><path d="M12 2c-5.5 0-10 4.5-10 10s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-4.4 0-8-3.6-8-8s3.6-8 8-8 8 3.6 8 8-3.6 8-8 8z"/><path d="M12 2a10 10 0 0 0-4 1c-4-4-4-10-4-10s6 6 10 6 10-6 10-6-4 6-4 10a10 10 0 0 0-4-1z"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="col-span-1">
+                <h4 class="text-lg font-semibold mb-4">Cursos</h4>
+                <ul class="list-none text-gray-400 text-sm space-y-2">
+                    <li><a href="#" class="hover:text-blue-600 transition duration-300">Blockchain Básico</a></li>
+                    <li><a href="#" class="hover:text-blue-600 transition duration-300">Contratos Inteligentes</a></li>
+                    <li><a href="#" class="hover:text-blue-600 transition duration-300">DeFi Avanzado</a></li>
+                    <li><a href="#" class="hover:text-blue-600 transition duration-300">NFT MasterClass</a></li>
+                </ul>
+            </div>
+            <div class="col-span-1">
+                <h4 class="text-lg font-semibold mb-4">Herramientas</h4>
+                <ul class="list-none text-gray-400 text-sm space-y-2">
+                    <li><a href="#" class="hover:text-blue-600 transition duration-300">Faucet de Tokens</a></li>
+                    <li><a href="#" class="hover:text-blue-600 transition duration-300">Trading Simulator</a></li>
+                    <li><a href="#" class="hover:text-blue-600 transition duration-300">NFT Creator</a></li>
+                    <li><a href="#" class="hover:text-blue-600 transition duration-300">Portfolio Tracker</a></li>
+                </ul>
+            </div>
+            <div class="col-span-1">
+                <h4 class="text-lg font-semibold mb-4">Contacto</h4>
+                <ul class="list-none text-gray-400 text-sm space-y-2">
+                    <li><a href="mailto:montesdegalaviz@gmail.com" class="hover:text-blue-600 transition duration-300">montesdegalaviz@gmail.com</a></li>
+                    <li>+591 78327008</li>
+                    <li>San Francisco, CA</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
